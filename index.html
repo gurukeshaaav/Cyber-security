@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#17142b"><title>Mathematics in Cybersecurity | CyberLab</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="glow g1"></div><div class="glow g2"></div>
+<header><a class="brand"><b>⌁</b><span><strong>CYBER<span>LAB</span></strong><small>MATHEMATICS IN CYBERSECURITY</small></span></a><div class="top-actions"><label>● INTERACTIVE DEMO</label><button id="fullscreenBtn" aria-label="Fullscreen">⛶</button></div></header>
+<section class="hero"><div><p class="eyebrow">A MATHEMATICAL APPROACH TO DIGITAL SAFETY</p><h1>One PIN. <em>One million</em><br>possible combinations.</h1><p>Explore how number systems, probability and logical decisions work together in a digital authentication model.</p></div><aside><b>10<sup>6</sup></b><span><strong>1,000,000</strong><small>possible 6-digit PINs</small></span></aside></section>
+<div class="environment"><b>▣ &nbsp; LOCAL DEMONSTRATION ENVIRONMENT</b><span>Illustrative interface · No real account or server connection</span></div>
+<main class="dashboard">
+<section class="panel lock">
+<div class="heading"><div><small>01 / AUTHENTICATION</small><h2>Digital security lock</h2></div><i>⌑</i></div>
+<p class="intro">Enter the 6-digit access PIN to test the authentication process.</p>
+<label class="field-label" for="password">SECURITY PIN</label>
+<div class="pinbox"><input id="password" type="password" inputmode="numeric" maxlength="6" autocomplete="off" placeholder="••••••"><span id="pinCount">0 / 6</span></div>
+<div class="keypad">
+<button data-digit="1">1</button><button data-digit="2">2</button><button data-digit="3">3</button>
+<button data-digit="4">4</button><button data-digit="5">5</button><button data-digit="6">6</button>
+<button data-digit="7">7</button><button data-digit="8">8</button><button data-digit="9">9</button>
+<span></span><button data-digit="0">0</button><span></span></div>
+<div class="actions"><button class="verify" id="enterBtn">VERIFY PIN <b>→</b></button><button class="clear" id="clearBtn">CLEAR</button></div>
+<div class="attempts"><div><span>ATTEMPTS AVAILABLE</span><strong id="attemptsText">03 / 03</strong></div><div class="bars" id="attemptBars"><i class="active"></i><i class="active"></i><i class="active"></i></div></div>
+<p class="hint">Demo PIN: <b>258046</b> · Three attempts are allowed.</p>
+</section>
+<section class="panel output">
+<div class="heading"><div><small>02 / SYSTEM RESPONSE</small><h2>Authentication output</h2></div><i>◈</i></div>
+<div class="result waiting" id="outputContent" aria-live="polite">
+<div class="symbol" id="outputGraphic">?</div><small id="outputKicker">AWAITING INPUT</small><h3 id="outputTitle">Ready to verify</h3>
+<p id="outputMessage">Your result will appear here after you enter a 6-digit PIN and select Verify.</p>
+<div class="details" id="outputDetails"><div><small>STATUS</small><b>STANDBY</b></div><div><small>ACCESS</small><b>NOT CHECKED</b></div></div>
+</div><div class="system-state"><i></i><span id="systemState">SYSTEM STANDING BY</span></div>
+</section>
+<section class="panel maths">
+<div class="heading"><div><small>03 / MATHEMATICAL MODEL</small><h2>The maths behind the lock</h2></div><i>∑</i></div>
+<div class="formula"><small>6-DIGIT PIN SEARCH SPACE</small><strong>10<sup>6</sup> = 1,000,000</strong><span>10 choices for each of 6 positions</span></div>
+<div class="math-list">
+<article><b>01</b><div><h3>Exponents</h3><p>10⁶ means 10 multiplied by itself six times: 10 × 10 × 10 × 10 × 10 × 10 = 1,000,000.</p></div></article>
+<article><b>02</b><div><h3>Combinatorics</h3><p>Each of six positions has 10 possible digits. By the multiplication principle, 10⁶ combinations are possible.</p></div></article>
+<article><b>03</b><div><h3>Probability</h3><p>If every PIN is equally likely, the chance of guessing one specific PIN in one try is 1 / 1,000,000.</p></div></article>
+<article><b>04</b><div><h3>Exponential growth</h3><p>4 digits = 10⁴; 5 digits = 10⁵; 6 digits = 10⁶. Each extra digit multiplies the possibilities by 10.</p></div></article>
+<article><b>05</b><div><h3>Place value & positions</h3><p>A PIN contains six ordered positions. Changing a digit or its position creates a different PIN.</p></div></article>
+<article><b>06</b><div><h3>Multiple-attempt probability</h3><p>With three distinct guesses and equally likely PINs, the chance of success is 3 / 1,000,000.</p></div></article>
+<article><b>07</b><div><h3>Modular arithmetic</h3><p>Modular arithmetic works with remainders. For example, 17 mod 10 = 7. It is used in many cryptographic methods.</p></div></article>
+<article><b>08</b><div><h3>Boolean algebra</h3><p>The comparison produces TRUE or FALSE: a matching PIN grants access; a mismatch denies access.</p></div></article>
+<article><b>09</b><div><h3>Algorithms</h3><p>Receive input → validate length → compare → decide → display the result.</p></div></article>
+<article><b>10</b><div><h3>Search space & information</h3><p>The search space is the total set of possible PINs. A larger search space generally makes random guessing less likely to succeed.</p></div></article>
+</div><p class="math-note">Scroll this panel to explore every concept. It does not auto-scroll.</p>
+</section></main>
+<footer><span>CYBERLAB <b>×</b> MATHEMATICS</span><span>Educational model · Responsive layout</span><button id="resetBtn">↻ RESET DEMO</button></footer>
+<script src="script.js"></script></body></html>
